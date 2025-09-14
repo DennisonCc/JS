@@ -1,0 +1,27 @@
+//bucles son para automatizar tareas repetitivas
+let hamburguesa=["Pan","Lechuga","Carne","Tomate","Pan"]
+//for
+
+for(let i=0 ;i<5;i++){
+    console.log(`lo que hay en tu hamburguesa es: ${hamburguesa[i]}`)
+}
+//while
+/*
+    aqui la i no se crea dentro del bucle sino afuera
+    esta definido con anterioridad esto hace que no entre al bucle 
+    si no es necesario
+*/
+let i=2;
+while(i<hamburguesa.length){
+    console.log("esto es un while: "+ hamburguesa[i++])
+
+}
+//do while
+//aqui el codigo corre una sola vez
+
+//for of
+
+for(let valor of hamburguesa){
+    console.log(valor )
+
+}

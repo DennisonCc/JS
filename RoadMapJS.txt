@@ -1,0 +1,68 @@
+# Guía para Convertirse en Experto en JavaScript
+
+## Objetivo
+Este issue documenta una guía para aprender JavaScript desde cero hasta un nivel experto. Está orientado a personas sin conocimientos previos en programación y proporciona una ruta estructurada, recursos y proyectos prácticos.
+
+## Fases del Aprendizaje
+
+### 1. Fundamentos de Programación
+- Aprender qué es la programación y cómo funciona.
+- Entender lógica básica: variables, operadores, condicionales, bucles.
+- Práctica: ejercicios simples usando la consola del navegador.
+
+### 2. JavaScript Básico
+- Sintaxis de JavaScript.
+- Tipos de datos: string, number, boolean, array, object.
+- Funciones y estructuras de control.
+- Manipulación de HTML (DOM).
+
+### 3. Proyectos Prácticos Iniciales
+- Calculadora simple.
+- Lista de tareas.
+- Juego de adivinar el número.
+
+### 4. JavaScript Intermedio
+- Funciones avanzadas, callbacks, promesas.
+- Manipulación avanzada de DOM.
+- Consumo de APIs.
+- Manejo de errores.
+
+### 5. JavaScript Avanzado
+- Programación orientada a objetos (POO).
+- ES6+ (nueva sintaxis y características modernas).
+- Asincronía avanzada: async/await.
+- Estructuras de datos complejas.
+- Testing y buenas prácticas.
+
+### 6. Frameworks y Herramientas Modernas
+- Aprender React, Vue o Angular.
+- Node.js para backend.
+- Herramientas de desarrollo: Webpack, Babel, ESLint.
+
+### 7. Proyectos de Nivel Experto
+- Aplicación web completa (frontend + backend).
+- Consumo y gestión de bases de datos.
+- Seguridad y optimización.
+
+---
+## Recursos Recomendados
+- [MDN Web Docs](https://developer.mozilla.org/es/docs/Web/JavaScript)
+- [FreeCodeCamp](https://www.freecodecamp.org/espanol/)
+- [JavaScript.info](https://es.javascript.info/)
+- [YouTube: midudev, Fazt, Carlos Azaustre]
+
+---
+## Consejos Clave
+- Practica todos los días.
+- Construye proyectos reales.
+- Únete a comunidades de desarrolladores.
+- Documenta tu aprendizaje y tus proyectos en este repositorio.
+
+---
+## Próximos pasos
+1. Crea una carpeta para tus proyectos de práctica.
+2. Documenta tu progreso.
+3. Avanza por las fases según tu ritmo.
+
+---
+**¡Empieza hoy tu camino para convertirte en experto en JavaScript!**
