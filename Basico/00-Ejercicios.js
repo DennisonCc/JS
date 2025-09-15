@@ -424,3 +424,58 @@ for(let i = cadena.length - 1; i >= 0; i--) {
     invertida += cadena[i];
 }
 console.log(invertida);
+
+
+console.log("----------Funciones Ejercicios--------")
+
+//crear funcion que reciba dos numeros y devuelva la suma
+
+function sumaNumeros(a=0,b=0){
+    console.log(a+b);
+}
+sumaNumeros(20+2)
+//crear funcionque reciba un array y devuelva el mayor
+
+function devolverMayor(array=[]){
+   mayor=array[0]
+    for(i=0;i<array.length;i++){
+        if(array[i]>mayor){
+            mayor=array[i]
+             
+        }
+       
+    }
+    console.log("el mayor es" + mayor)
+   
+}
+
+devolverMayor([30,1,27,3,4])
+
+function devolverNumVOcales(cadena){
+    vocales="aAeEiIoOuU";
+    contador=0;
+    for(i=0;i<cadena.length;i++){
+        if(vocales.includes(cadena[i])){
+            contador++
+        }
+        
+    }
+    console.log(contador)
+}
+devolverNumVOcales("aaaaJJJJJJJJaaaa")
+
+
+function devolverComun(arra1 = [], arra2 = []) {
+    let arraComun = [];
+    for(let i = 0; i < arra1.length; i++) {
+        for(let j = 0; j < arra2.length; j++) {
+            if(arra1[i] === arra2[j]) {
+                arraComun.push(arra1[i]);
+                break; 
+            }
+        }
+    }
+    console.log(arraComun);
+    
+}
+devolverComun(["DEnnison","ariel","chalacan"],["ariel","maria","de la cruz"])
